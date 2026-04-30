@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="Ingredient" format=3 uid="uid://dxgvr2uf4c6gk"]
+
+[ext_resource type="Script" uid="uid://bqojbhhdkji64" path="res://ingredients/scripts/ingredient.gd" id="1_pykka"]
+[ext_resource type="Script" uid="uid://bj05b1vfbv3ij" path="res://ingredients/scripts/translation_info.gd" id="2_l7mou"]
+[ext_resource type="Texture2D" uid="uid://djb2bf2pmlg7r" path="res://ingredients/assets/raw_cute_critter.png" id="2_qw6us"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jo46x"]
+atlas = ExtResource("2_qw6us")
+region = Rect2(250, 0, 250, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gg1xu"]
+atlas = ExtResource("2_qw6us")
+region = Rect2(250, 100, 250, 100)
+
+[sub_resource type="Resource" id="Resource_5i2hn"]
+script = ExtResource("2_l7mou")
+alien_word = SubResource("AtlasTexture_gg1xu")
+metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rjfkh"]
+atlas = ExtResource("2_qw6us")
+region = Rect2(250, 200, 250, 100)
+
+[sub_resource type="Resource" id="Resource_a2bek"]
+script = ExtResource("2_l7mou")
+alien_race = 1
+alien_word = SubResource("AtlasTexture_rjfkh")
+metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
+
+[resource]
+script = ExtResource("1_pykka")
+name = "raw_cute_critter"
+type = 1
+translated_name = SubResource("AtlasTexture_jo46x")
+vocabulary = Array[ExtResource("2_l7mou")]([SubResource("Resource_5i2hn"), SubResource("Resource_a2bek")])
+metadata/_custom_type_script = "uid://bqojbhhdkji64"

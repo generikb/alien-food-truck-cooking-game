@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Planet" format=3 uid="uid://cqcma7j60toc0"]
+
+[ext_resource type="Script" uid="uid://bblqwyh8pgcb5" path="res://planets/scripts/planet.gd" id="1_i7jfy"]
+[ext_resource type="Script" uid="uid://b3tp1iryspvs1" path="res://aliens/scripts/alien_resource.gd" id="1_qtp0v"]
+[ext_resource type="Resource" uid="uid://m2poeq831s65" path="res://aliens/test_alien_1.tres" id="2_dg4ro"]
+
+[resource]
+script = ExtResource("1_i7jfy")
+name = "WAZZA"
+alien_inhabitants = Dictionary[ExtResource("1_qtp0v"), int]({
+ExtResource("2_dg4ro"): 1
+})
+metadata/_custom_type_script = "uid://bblqwyh8pgcb5"

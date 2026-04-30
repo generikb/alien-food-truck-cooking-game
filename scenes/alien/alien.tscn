@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://coyf1iexx6fv3"]
+
+[ext_resource type="Script" uid="uid://4nveh5b2gpym" path="res://scenes/alien/scripts/alien.gd" id="1_vdrsh"]
+[ext_resource type="Texture2D" uid="uid://m4u511q417n4" path="res://aliens/assets/test alien.png" id="2_xit3u"]
+[ext_resource type="Texture2D" uid="uid://k5pn8xli5ij2" path="res://aliens/assets/speech_bubble.png" id="3_y7hky"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_y7hky"]
+
+[node name="Alien" type="Control" unique_id=470027070]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_vdrsh")
+
+[node name="AlienImage" type="TextureRect" parent="." unique_id=1229867636]
+layout_mode = 1
+offset_right = 900.0
+offset_bottom = 500.0
+texture = ExtResource("2_xit3u")
+
+[node name="PanelContainer" type="PanelContainer" parent="AlienImage" unique_id=513091387]
+layout_mode = 0
+offset_left = -474.0
+offset_top = 7.0
+offset_right = -324.0
+offset_bottom = 157.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_y7hky")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="AlienImage/PanelContainer" unique_id=981434640]
+layout_mode = 2
+texture = ExtResource("3_y7hky")
+patch_margin_left = 75
+patch_margin_top = 75
+patch_margin_right = 75
+patch_margin_bottom = 75
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="AlienImage/PanelContainer" unique_id=544016444]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="AlienOrder" type="HFlowContainer" parent="AlienImage/PanelContainer/MarginContainer" unique_id=1268658666]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(510, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4

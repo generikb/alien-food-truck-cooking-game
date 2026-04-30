@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="Recipe" format=3 uid="uid://dhpk4nhd1fip0"]
+
+[ext_resource type="Texture2D" uid="uid://cnlgrh2ci6h77" path="res://recipes/assets/test veggie.png" id="1_6m4rf"]
+[ext_resource type="Script" uid="uid://bqojbhhdkji64" path="res://ingredients/scripts/ingredient.gd" id="1_gtlm5"]
+[ext_resource type="Resource" uid="uid://bpwfqvrk2kqcl" path="res://ingredients/test_carrot.tres" id="2_6m4rf"]
+[ext_resource type="Script" uid="uid://bcb10xydfb656" path="res://recipes/scripts/recipe.gd" id="2_axst1"]
+[ext_resource type="Texture2D" uid="uid://m5n8ovpa7mpl" path="res://ingredients/assets/raw_carrot.png" id="5_pjxpc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pjxpc"]
+atlas = ExtResource("5_pjxpc")
+region = Rect2(750, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5nk3b"]
+atlas = ExtResource("5_pjxpc")
+region = Rect2(250, 0, 206.3482, 100)
+
+[resource]
+script = ExtResource("2_axst1")
+name = "raw_carrot"
+translated_name = SubResource("AtlasTexture_5nk3b")
+type = 3
+ingredients = Array[ExtResource("1_gtlm5")]([ExtResource("2_6m4rf")])
+burger_image = ExtResource("1_6m4rf")
+pantry_image = SubResource("AtlasTexture_pjxpc")
+metadata/_custom_type_script = "uid://bcb10xydfb656"

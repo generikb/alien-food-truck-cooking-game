@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Recipe" format=3 uid="uid://vxa217wncg3x"]
+
+[ext_resource type="Texture2D" uid="uid://bkpdqsxpmkia0" path="res://recipes/assets/raw_cute_critter.png" id="1_87tl1"]
+[ext_resource type="Script" uid="uid://bqojbhhdkji64" path="res://ingredients/scripts/ingredient.gd" id="1_rsk0q"]
+[ext_resource type="Script" uid="uid://bcb10xydfb656" path="res://recipes/scripts/recipe.gd" id="2_5tvf7"]
+[ext_resource type="Resource" uid="uid://dxgvr2uf4c6gk" path="res://ingredients/ingredient_cute_critter.tres" id="3_ieg3m"]
+[ext_resource type="Texture2D" uid="uid://djb2bf2pmlg7r" path="res://ingredients/assets/raw_cute_critter.png" id="5_0f20f"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nonkp"]
+atlas = ExtResource("5_0f20f")
+region = Rect2(250, 0, 250, 100)
+
+[resource]
+script = ExtResource("2_5tvf7")
+name = "raw_cute_critter"
+translated_name = SubResource("AtlasTexture_nonkp")
+type = 1
+ingredients = Array[ExtResource("1_rsk0q")]([ExtResource("3_ieg3m")])
+burger_image = ExtResource("1_87tl1")
+pantry_image = ExtResource("1_87tl1")
+metadata/_custom_type_script = "uid://bcb10xydfb656"

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dx2gjv4tiy20m"]
+
+[ext_resource type="Script" uid="uid://boep1571cai8p" path="res://scenes/food_truck/script/food_truck.gd" id="1_byhn1"]
+[ext_resource type="PackedScene" uid="uid://cpf3llrkmpwly" path="res://scenes/translator_component/translator_component.tscn" id="1_g0gyk"]
+[ext_resource type="PackedScene" uid="uid://v32d0x7gxsnq" path="res://scenes/pantry_component/pantry_component.tscn" id="2_byhn1"]
+[ext_resource type="PackedScene" uid="uid://coyf1iexx6fv3" path="res://scenes/alien/alien.tscn" id="2_muqak"]
+[ext_resource type="Script" uid="uid://bqojbhhdkji64" path="res://ingredients/scripts/ingredient.gd" id="3_blc6a"]
+[ext_resource type="Resource" uid="uid://cgfqgioqk7n7i" path="res://recipes/master_recipe_book.tres" id="3_muqak"]
+[ext_resource type="Resource" uid="uid://27ay08t8s7x4" path="res://ingredients/test_fish.tres" id="4_muqak"]
+[ext_resource type="Resource" uid="uid://dcf1bph82pe07" path="res://ingredients/test_grill.tres" id="5_dphbk"]
+
+[node name="FoodTruck" type="Node2D" unique_id=1812292303]
+script = ExtResource("1_byhn1")
+
+[node name="Alien" parent="." unique_id=1529120254 node_paths=PackedStringArray("translator_component") instance=ExtResource("2_muqak")]
+translator_component = NodePath("../TranslatorComponent")
+
+[node name="TranslatorComponent" parent="." unique_id=455051415 node_paths=PackedStringArray("pantry_component") instance=ExtResource("1_g0gyk")]
+master_recipe_book = ExtResource("3_muqak")
+pantry_component = NodePath("../PantryComponent")
+
+[node name="PantryComponent" parent="." unique_id=2011449451 instance=ExtResource("2_byhn1")]
+ingredients = Array[ExtResource("3_blc6a")]([ExtResource("4_muqak"), ExtResource("5_dphbk")])
+
+[node name="Button" type="Button" parent="." unique_id=385737400]
+offset_left = 78.0
+offset_top = 124.0
+offset_right = 202.0
+offset_bottom = 155.0
+text = "get alien menu"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

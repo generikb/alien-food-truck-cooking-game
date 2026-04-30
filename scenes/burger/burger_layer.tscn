@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cn3c8llxqsn8t"]
+
+[ext_resource type="Script" uid="uid://icaktye6gdvl" path="res://scenes/burger/scripts/burger_layer.gd" id="1_coohs"]
+
+[node name="BurgerLayer" type="TextureRect" unique_id=640480947]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_coohs")

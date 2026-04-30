@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="Ingredient" format=3 uid="uid://bpwfqvrk2kqcl"]
+
+[ext_resource type="Script" uid="uid://bqojbhhdkji64" path="res://ingredients/scripts/ingredient.gd" id="1_sfo1e"]
+[ext_resource type="Script" uid="uid://bj05b1vfbv3ij" path="res://ingredients/scripts/translation_info.gd" id="2_b4so5"]
+[ext_resource type="Texture2D" uid="uid://m5n8ovpa7mpl" path="res://ingredients/assets/raw_carrot.png" id="2_i1rwf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yisbq"]
+atlas = ExtResource("2_i1rwf")
+region = Rect2(250, 0, 206.31128, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jyip1"]
+atlas = ExtResource("2_i1rwf")
+region = Rect2(250, 100, 250, 100)
+
+[sub_resource type="Resource" id="Resource_sfo1e"]
+script = ExtResource("2_b4so5")
+alien_word = SubResource("AtlasTexture_jyip1")
+metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qsl4f"]
+atlas = ExtResource("2_i1rwf")
+region = Rect2(250, 200, 250, 100)
+
+[sub_resource type="Resource" id="Resource_b4so5"]
+script = ExtResource("2_b4so5")
+alien_race = 1
+alien_word = SubResource("AtlasTexture_qsl4f")
+metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
+
+[resource]
+script = ExtResource("1_sfo1e")
+name = "purple_carrot"
+type = 2
+translated_name = SubResource("AtlasTexture_yisbq")
+vocabulary = Array[ExtResource("2_b4so5")]([SubResource("Resource_sfo1e"), SubResource("Resource_b4so5")])
+metadata/_custom_type_script = "uid://bqojbhhdkji64"

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dj5uuhh6dcql"]
+
+[ext_resource type="Script" uid="uid://dthuhcphlujhh" path="res://scenes/cooking_component/scripts/cooking_component.gd" id="1_3ccqe"]
+
+[node name="CookingComponent" type="Node" unique_id=707008023]
+script = ExtResource("1_3ccqe")

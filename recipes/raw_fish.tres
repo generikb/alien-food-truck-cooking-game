@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Recipe" format=3 uid="uid://dxnofgvp8fooi"]
+
+[ext_resource type="Script" uid="uid://bqojbhhdkji64" path="res://ingredients/scripts/ingredient.gd" id="1_6psbk"]
+[ext_resource type="Texture2D" uid="uid://deoxi2pq8c31" path="res://recipes/assets/test fish.png" id="1_oexj2"]
+[ext_resource type="Script" uid="uid://bcb10xydfb656" path="res://recipes/scripts/recipe.gd" id="2_k3t6j"]
+[ext_resource type="Resource" uid="uid://27ay08t8s7x4" path="res://ingredients/test_fish.tres" id="2_oexj2"]
+[ext_resource type="Texture2D" uid="uid://mdy8qtl11w88" path="res://ingredients/assets/raw_fish.png" id="5_r2buu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sxgts"]
+atlas = ExtResource("5_r2buu")
+region = Rect2(250, 0, 250, 100)
+
+[resource]
+script = ExtResource("2_k3t6j")
+name = "raw_fish"
+translated_name = SubResource("AtlasTexture_sxgts")
+type = 1
+ingredients = Array[ExtResource("1_6psbk")]([ExtResource("2_oexj2")])
+burger_image = ExtResource("1_oexj2")
+metadata/_custom_type_script = "uid://bcb10xydfb656"

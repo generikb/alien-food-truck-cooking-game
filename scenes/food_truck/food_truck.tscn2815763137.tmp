@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://dx2gjv4tiy20m"]
+
+[ext_resource type="Script" uid="uid://boep1571cai8p" path="res://scenes/food_truck/script/food_truck.gd" id="1_byhn1"]
+[ext_resource type="PackedScene" uid="uid://v32d0x7gxsnq" path="res://scenes/pantry_component/pantry_component.tscn" id="2_byhn1"]
+[ext_resource type="PackedScene" uid="uid://coyf1iexx6fv3" path="res://scenes/alien/alien.tscn" id="2_muqak"]
+[ext_resource type="Script" uid="uid://bqojbhhdkji64" path="res://ingredients/scripts/ingredient.gd" id="3_blc6a"]
+[ext_resource type="PackedScene" uid="uid://dj5uuhh6dcql" path="res://scenes/cooking_component/cooking_component.tscn" id="3_iket2"]
+[ext_resource type="Resource" uid="uid://cgfqgioqk7n7i" path="res://recipes/master_recipe_book.tres" id="3_muqak"]
+[ext_resource type="Resource" uid="uid://27ay08t8s7x4" path="res://ingredients/test_fish.tres" id="4_muqak"]
+[ext_resource type="Resource" uid="uid://dcf1bph82pe07" path="res://ingredients/test_grill.tres" id="5_dphbk"]
+[ext_resource type="Resource" uid="uid://bpwfqvrk2kqcl" path="res://ingredients/test_carrot.tres" id="9_dphbk"]
+[ext_resource type="PackedScene" uid="uid://boidmvf86dlrb" path="res://scenes/debug_food_maker/debug_food_maker.tscn" id="10_1v1of"]
+[ext_resource type="Resource" uid="uid://bous7nam0pfkr" path="res://ingredients/test_burger.tres" id="11_g5mrg"]
+[ext_resource type="PackedScene" uid="uid://j4rsusym2yor" path="res://scenes/burger/burger.tscn" id="13_5o28k"]
+[ext_resource type="PackedScene" uid="uid://djqq2acg8b32b" path="res://scenes/meat_ingredient/meat_ingredient.tscn" id="14_oln24"]
+[ext_resource type="Resource" uid="uid://dxnofgvp8fooi" path="res://recipes/raw_fish.tres" id="15_n40pv"]
+[ext_resource type="Resource" uid="uid://dhpk4nhd1fip0" path="res://recipes/raw_carrot.tres" id="17_xifi5"]
+[ext_resource type="Script" uid="uid://g8sq3dv8mkye" path="res://scenes/food_truck/script/grill_test.gd" id="18_lya7w"]
+
+[node name="FoodTruck" type="Node2D" unique_id=1812292303]
+script = ExtResource("1_byhn1")
+
+[node name="Alien" parent="." unique_id=1529120254 node_paths=PackedStringArray("pantry_component") instance=ExtResource("2_muqak")]
+pantry_component = NodePath("../PantryComponent")
+
+[node name="CookingComponent" parent="." unique_id=707008023 node_paths=PackedStringArray("pantry_component") instance=ExtResource("3_iket2")]
+pantry_component = NodePath("../PantryComponent")
+
+[node name="PantryComponent" parent="." unique_id=2011449451 instance=ExtResource("2_byhn1")]
+pantry = Array[ExtResource("3_blc6a")]([ExtResource("4_muqak"), ExtResource("9_dphbk"), ExtResource("5_dphbk"), ExtResource("11_g5mrg")])
+master_recipe_book = ExtResource("3_muqak")
+
+[node name="DebugFoodMaker" parent="." unique_id=1049929266 node_paths=PackedStringArray("pantry_component", "cooking_component", "burger", "alien") instance=ExtResource("10_1v1of")]
+pantry_component = NodePath("../PantryComponent")
+cooking_component = NodePath("../CookingComponent")
+burger = NodePath("../Burger")
+alien = NodePath("../Alien")
+
+[node name="Burger" parent="." unique_id=2145645586 instance=ExtResource("13_5o28k")]
+offset_left = 385.0
+offset_top = 154.0
+offset_right = 760.0
+offset_bottom = 454.0
+
+[node name="RawFish" parent="." unique_id=1481134545 instance=ExtResource("14_oln24")]
+offset_left = 771.0
+offset_top = 378.0
+offset_right = 771.0
+offset_bottom = 378.0
+recipe = ExtResource("15_n40pv")
+
+[node name="RawCarrot" parent="." unique_id=1251739472 instance=ExtResource("14_oln24")]
+offset_left = 774.0
+offset_top = 239.0
+offset_right = 774.0
+offset_bottom = 239.0
+recipe = ExtResource("17_xifi5")
+
+[node name="CookTest" type="Button" parent="." unique_id=871285046]
+offset_left = 30.0
+offset_top = 160.0
+offset_right = 177.0
+offset_bottom = 191.0
+text = "testing cook thing"
+
+[node name="GrillTest" type="PanelContainer" parent="." unique_id=1615772355 node_paths=PackedStringArray("cooking_component") groups=["cooking_station"]]
+offset_left = 36.0
+offset_top = 326.0
+offset_right = 305.0
+offset_bottom = 462.0
+script = ExtResource("18_lya7w")
+cooking_component = NodePath("../CookingComponent")
+cooking_method = ExtResource("5_dphbk")
+
+[node name="GrillingFood" type="TextureRect" parent="GrillTest" unique_id=1030031564]
+layout_mode = 2
+stretch_mode = 2
+
+[node name="Label" type="Label" parent="GrillTest" unique_id=737037137]
+layout_mode = 2
+text = "Test Grill"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="CookTest" to="." method="_on_cook_test_pressed"]

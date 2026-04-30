@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://byf3t8mgiuymf"]
+
+[ext_resource type="Script" uid="uid://be173txn7sand" path="res://globals/scripts/day_planner.gd" id="1_exrfa"]
+[ext_resource type="Script" uid="uid://bblqwyh8pgcb5" path="res://planets/scripts/planet.gd" id="2_i6ag7"]
+[ext_resource type="Resource" uid="uid://cqcma7j60toc0" path="res://planets/test_planet_1.tres" id="3_nm4tv"]
+[ext_resource type="Resource" uid="uid://b412yq2f1lw6c" path="res://planets/test_planet_2.tres" id="4_fpwa3"]
+
+[node name="DayPlanner" type="Node" unique_id=1215292247]
+script = ExtResource("1_exrfa")
+planets = Array[ExtResource("2_i6ag7")]([ExtResource("3_nm4tv"), ExtResource("4_fpwa3")])
+current_planet = ExtResource("3_nm4tv")

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://v8yxgn2ovhxw"]
+
+[ext_resource type="Script" uid="uid://c70ycvdq277rb" path="res://scenes/cooking_station/scripts/cooking_station.gd" id="1_kpd3r"]
+
+[node name="CookingStation" type="PanelContainer" unique_id=1032772467]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -920.0
+offset_bottom = -495.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kpd3r")
+
+[node name="Label" type="Label" parent="." unique_id=1102902925]
+layout_mode = 2
+text = "Test Grill"
+horizontal_alignment = 1

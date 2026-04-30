@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://v32d0x7gxsnq"]
+
+[ext_resource type="Script" uid="uid://b78k5y55mf1e0" path="res://scenes/pantry_component/scripts/pantry_component.gd" id="1_3jail"]
+
+[node name="PantryComponent" type="Node" unique_id=2011449451]
+script = ExtResource("1_3jail")

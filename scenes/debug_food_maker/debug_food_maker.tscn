@@ -1,0 +1,163 @@
+[gd_scene format=3 uid="uid://boidmvf86dlrb"]
+
+[ext_resource type="Script" uid="uid://dmw8px4r8qjiq" path="res://scenes/debug_food_maker/scripts/debug_food_maker.gd" id="1_2jw2f"]
+[ext_resource type="PackedScene" uid="uid://u6kybbaltslx" path="res://scenes/debug_food_maker/debug_vocabulary_info.tscn" id="2_brsxi"]
+[ext_resource type="Resource" uid="uid://bpwfqvrk2kqcl" path="res://ingredients/test_carrot.tres" id="3_np0w2"]
+[ext_resource type="Resource" uid="uid://27ay08t8s7x4" path="res://ingredients/test_fish.tres" id="4_gp5eo"]
+[ext_resource type="Resource" uid="uid://dcf1bph82pe07" path="res://ingredients/test_grill.tres" id="5_jptmr"]
+[ext_resource type="Resource" uid="uid://bous7nam0pfkr" path="res://ingredients/test_burger.tres" id="6_np0w2"]
+[ext_resource type="Script" uid="uid://b451vsva3h7ci" path="res://scenes/debug_food_maker/scripts/temp_trash_can.gd" id="7_gp5eo"]
+
+[node name="DebugFoodMaker" type="Node" unique_id=1049929266]
+script = ExtResource("1_2jw2f")
+
+[node name="AddBurger" type="Button" parent="." unique_id=1674463682]
+visible = false
+offset_left = 835.0
+offset_top = 1012.0
+offset_right = 931.0
+offset_bottom = 1043.0
+text = "Add Burger"
+
+[node name="ServeMealButton" type="Button" parent="." unique_id=1158146316]
+unique_name_in_owner = true
+visible = false
+offset_left = 1005.0
+offset_top = 993.0
+offset_right = 1107.0
+offset_bottom = 1024.0
+text = "SERVE MEAL"
+
+[node name="NextOrderButton" type="Button" parent="." unique_id=135488376]
+unique_name_in_owner = true
+offset_left = 1794.0
+offset_top = 1032.0
+offset_right = 1901.0
+offset_bottom = 1063.0
+text = "NEXT ORDER"
+
+[node name="CookingPanel" type="PanelContainer" parent="." unique_id=848503788]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+
+[node name="MarginContainer" type="MarginContainer" parent="CookingPanel" unique_id=782859341]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CookingPanel/MarginContainer" unique_id=557980704]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CookingPanel/MarginContainer/VBoxContainer" unique_id=273541287]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1390355331]
+layout_mode = 2
+text = "Alien's Order: "
+
+[node name="AlienOrder" type="Label" parent="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=50673417]
+unique_name_in_owner = true
+layout_mode = 2
+text = "order text here"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="CookingPanel/MarginContainer/VBoxContainer" unique_id=1941937687]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=2079803983]
+layout_mode = 2
+text = "Meal Prep: "
+
+[node name="MealPrep" type="Label" parent="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1389479817]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="CookingPanel/MarginContainer/VBoxContainer" unique_id=261488222]
+layout_mode = 2
+
+[node name="AddRawFish" type="Button" parent="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1989323912]
+layout_mode = 2
+text = "Add Raw Fish"
+
+[node name="AddGrilledFish" type="Button" parent="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=979710177]
+layout_mode = 2
+text = "Add Grilled Fish"
+
+[node name="AddRawCarrot" type="Button" parent="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1171146180]
+layout_mode = 2
+text = "Add Raw Carrot"
+
+[node name="AddGrilledCarrot" type="Button" parent="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1180675732]
+layout_mode = 2
+text = "Add Grilled Carrot"
+
+[node name="VocabularyPanel" type="PanelContainer" parent="." unique_id=1608794964]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VocabularyPanel" unique_id=215900739]
+layout_mode = 2
+
+[node name="Carrot" parent="VocabularyPanel/VBoxContainer" unique_id=1052803711 instance=ExtResource("2_brsxi")]
+layout_mode = 2
+ingredient = ExtResource("3_np0w2")
+
+[node name="Fish" parent="VocabularyPanel/VBoxContainer" unique_id=861392859 instance=ExtResource("2_brsxi")]
+layout_mode = 2
+ingredient = ExtResource("4_gp5eo")
+
+[node name="Grill" parent="VocabularyPanel/VBoxContainer" unique_id=1757382188 instance=ExtResource("2_brsxi")]
+layout_mode = 2
+ingredient = ExtResource("5_jptmr")
+
+[node name="Burger" parent="VocabularyPanel/VBoxContainer" unique_id=1698956771 instance=ExtResource("2_brsxi")]
+layout_mode = 2
+ingredient = ExtResource("6_np0w2")
+
+[node name="MoneyPanel" type="PanelContainer" parent="." unique_id=1473178534]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MoneyPanel" unique_id=1747387682]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MoneyPanel/HBoxContainer" unique_id=1885658950]
+layout_mode = 2
+text = "$"
+
+[node name="MoneyLabel" type="Label" parent="MoneyPanel/HBoxContainer" unique_id=454298546]
+layout_mode = 2
+text = "0"
+
+[node name="TrashPanel" type="PanelContainer" parent="." unique_id=1584814788]
+visible = false
+offset_left = 567.0
+offset_top = 984.0
+offset_right = 769.0
+offset_bottom = 1047.0
+script = ExtResource("7_gp5eo")
+
+[node name="Label" type="Label" parent="TrashPanel" unique_id=565328629]
+layout_mode = 2
+text = "Temp Trash"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="AddBurger" to="." method="_on_add_burger_pressed"]
+[connection signal="pressed" from="ServeMealButton" to="." method="_on_serve_meal_button_pressed"]
+[connection signal="pressed" from="NextOrderButton" to="." method="_on_next_order_button_pressed"]
+[connection signal="pressed" from="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer2/AddRawFish" to="." method="_on_add_raw_fish_pressed"]
+[connection signal="pressed" from="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer2/AddGrilledFish" to="." method="_on_add_grilled_fish_pressed"]
+[connection signal="pressed" from="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer2/AddRawCarrot" to="." method="_on_add_raw_carrot_pressed"]
+[connection signal="pressed" from="CookingPanel/MarginContainer/VBoxContainer/HBoxContainer2/AddGrilledCarrot" to="." method="_on_add_grilled_carrot_pressed"]

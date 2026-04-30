@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dyus85tnpllva"]
+
+[ext_resource type="Texture2D" uid="uid://dv7duhi4o4emf" path="res://scenes/food_truck/assets/trash_slot.png" id="1_3olno"]
+[ext_resource type="Script" uid="uid://b4g2sff8v8h8q" path="res://scenes/food_truck/script/trash_slot.gd" id="1_by3on"]
+
+[node name="TrashSlot" type="TextureRect" unique_id=1945748443]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_3olno")
+script = ExtResource("1_by3on")

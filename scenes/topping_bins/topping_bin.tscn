@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bjlyo5iy313gx"]
+
+[ext_resource type="Script" uid="uid://d4bs68gxx4ebu" path="res://scenes/topping_bins/scripts/topping_bin.gd" id="1_6w7hm"]
+[ext_resource type="Texture2D" uid="uid://m5n8ovpa7mpl" path="res://ingredients/assets/raw_carrot.png" id="2_8pr0j"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujdyk"]
+atlas = ExtResource("2_8pr0j")
+region = Rect2(750, 0, 150, 150)
+
+[node name="ToppingBin" type="Control" unique_id=1126579499]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 150.0
+offset_bottom = 150.0
+script = ExtResource("1_6w7hm")
+
+[node name="Image" type="TextureRect" parent="." unique_id=1788803008]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = SubResource("AtlasTexture_ujdyk")
+stretch_mode = 2

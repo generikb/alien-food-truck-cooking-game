@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cpf3llrkmpwly"]
+
+[ext_resource type="Script" uid="uid://b4k78xvfbcchv" path="res://scenes/translator_component/scripts/translator_component.gd" id="1_k30kn"]
+
+[node name="TranslatorComponent" type="Node" unique_id=455051415]
+script = ExtResource("1_k30kn")

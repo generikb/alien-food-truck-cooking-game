@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="AlienResource" format=3 uid="uid://m2poeq831s65"]
+
+[ext_resource type="Texture2D" uid="uid://m4u511q417n4" path="res://aliens/assets/test alien.png" id="1_mr4u4"]
+[ext_resource type="Script" uid="uid://b3tp1iryspvs1" path="res://aliens/scripts/alien_resource.gd" id="1_mv5a1"]
+
+[resource]
+script = ExtResource("1_mv5a1")
+image = ExtResource("1_mr4u4")
+metadata/_custom_type_script = "uid://b3tp1iryspvs1"

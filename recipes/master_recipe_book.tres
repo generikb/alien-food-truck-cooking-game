@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RecipeBook" format=3 uid="uid://cgfqgioqk7n7i"]
+
+[ext_resource type="Script" uid="uid://bcb10xydfb656" path="res://recipes/scripts/recipe.gd" id="1_f4nsv"]
+[ext_resource type="Resource" uid="uid://dxnofgvp8fooi" path="res://recipes/raw_fish.tres" id="2_6kwmr"]
+[ext_resource type="Script" uid="uid://04g5xl4f65it" path="res://recipes/scripts/recipe_book.gd" id="2_mnw3d"]
+[ext_resource type="Resource" uid="uid://eeu4n0p06qng" path="res://recipes/grilled_fish.tres" id="3_qu4gg"]
+[ext_resource type="Resource" uid="uid://dhpk4nhd1fip0" path="res://recipes/raw_carrot.tres" id="4_pfiiu"]
+[ext_resource type="Resource" uid="uid://cg8prreinlhce" path="res://recipes/grilled_carrot.tres" id="5_rlhm2"]
+[ext_resource type="Resource" uid="uid://csx5viqc4y0wo" path="res://recipes/burger.tres" id="6_rlhm2"]
+[ext_resource type="Resource" uid="uid://v3or17qk213v" path="res://recipes/raw_lettuce.tres" id="7_l3ckh"]
+[ext_resource type="Resource" uid="uid://vxa217wncg3x" path="res://recipes/raw_cute_critter.tres" id="8_px14v"]
+[ext_resource type="Resource" uid="uid://drhj2a8juejch" path="res://recipes/grilled_cute_critter.tres" id="9_6q755"]
+
+[resource]
+script = ExtResource("2_mnw3d")
+recipes = Array[ExtResource("1_f4nsv")]([ExtResource("4_pfiiu"), ExtResource("2_6kwmr"), ExtResource("5_rlhm2"), ExtResource("3_qu4gg"), ExtResource("6_rlhm2"), ExtResource("7_l3ckh"), ExtResource("8_px14v"), ExtResource("9_6q755")])
+metadata/_custom_type_script = "uid://04g5xl4f65it"

@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://ce0kl87y01kln"]
+
+[ext_resource type="Texture2D" uid="uid://gdpc2lf1gxf8" path="res://scenes/meat_rack/assets/meat_rack.png" id="1_apyf3"]
+[ext_resource type="Script" uid="uid://xxsi2u2y47t6" path="res://scenes/meat_rack/scripts/meat_rack.gd" id="1_veucw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n6v1x"]
+
+[node name="MeatRack" type="Control" unique_id=1284006078]
+layout_mode = 3
+anchors_preset = 0
+mouse_filter = 2
+script = ExtResource("1_veucw")
+
+[node name="MeatButton" type="Button" parent="." unique_id=464453974]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+flat = true
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=584308831]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_n6v1x")
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer" unique_id=605743337]
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("1_apyf3")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1705761697]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 225
+theme_override_constants/margin_top = 36
+
+[node name="MeatRackHBox" type="HBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1461380722]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+
+[connection signal="pressed" from="MeatButton" to="." method="_on_meat_button_pressed"]
