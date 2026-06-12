@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="CookingMethod" format=3 uid="uid://d22uk88yp5a0w"]
+
+[ext_resource type="Texture2D" uid="uid://dqfkyjd23qal0" path="res://scenes/cooking_station/assets/laser_grill.png" id="1_ak445"]
+[ext_resource type="Script" uid="uid://bwwouod8xyth6" path="res://ingredients/scripts/cooking_method.gd" id="1_ei8u6"]
+[ext_resource type="Script" uid="uid://bj05b1vfbv3ij" path="res://ingredients/scripts/translation_info.gd" id="2_ix475"]
+[ext_resource type="Texture2D" uid="uid://c4gb6pdrru7m8" path="res://ingredients/assets/grill.png" id="4_mcmsp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_moaik"]
+atlas = ExtResource("4_mcmsp")
+region = Rect2(250, 100, 250, 100)
+
+[sub_resource type="Resource" id="Resource_oksjj"]
+script = ExtResource("2_ix475")
+alien_word = SubResource("AtlasTexture_moaik")
+metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_typ5c"]
+atlas = ExtResource("4_mcmsp")
+region = Rect2(250, 200, 250, 100)
+
+[sub_resource type="Resource" id="Resource_mn5ms"]
+script = ExtResource("2_ix475")
+alien_race = 1
+alien_word = SubResource("AtlasTexture_typ5c")
+metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
+
+[resource]
+script = ExtResource("1_ei8u6")
+cooking_station_image = ExtResource("1_ak445")
+name = "laser_grill"
+cost = 5
+bonus_tip = 1
+type = 5
+vocabulary = Array[ExtResource("2_ix475")]([SubResource("Resource_oksjj"), SubResource("Resource_mn5ms")])
+metadata/_custom_type_script = "uid://bwwouod8xyth6"

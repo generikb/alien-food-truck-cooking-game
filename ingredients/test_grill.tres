@@ -30,6 +30,8 @@ metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
 [resource]
 script = ExtResource("1_m5mse")
 name = "laser_grill"
+cost = 5
+bonus_tip = 1
 type = 5
 translated_name = SubResource("AtlasTexture_ke6v3")
 vocabulary = Array[ExtResource("2_akyb6")]([SubResource("Resource_m5mse"), SubResource("Resource_akyb6")])

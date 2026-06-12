@@ -21,7 +21,6 @@ func _get_drag_data(at_position: Vector2) -> Variant:
 	
 	set_drag_preview(preview_control)
 	is_dragging = true
-	print("testing something when you drag meat")
 	Events.dragging_meat.emit()
 	return drag_data
 

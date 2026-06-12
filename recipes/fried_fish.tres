@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Recipe" format=3 uid="uid://c5t8c8wsfgag4"]
+
+[ext_resource type="Script" uid="uid://bqojbhhdkji64" path="res://ingredients/scripts/ingredient.gd" id="1_hxbd0"]
+[ext_resource type="Texture2D" uid="uid://sq3oekiah7bx" path="res://recipes/assets/fried_fish.png" id="1_qqouy"]
+[ext_resource type="Script" uid="uid://bcb10xydfb656" path="res://recipes/scripts/recipe.gd" id="2_o53qf"]
+[ext_resource type="Resource" uid="uid://27ay08t8s7x4" path="res://ingredients/test_fish.tres" id="3_bq6hh"]
+[ext_resource type="Resource" uid="uid://dc6pmt83e47la" path="res://ingredients/deep_fryer.tres" id="4_uprpq"]
+[ext_resource type="Texture2D" uid="uid://mdy8qtl11w88" path="res://ingredients/assets/raw_fish.png" id="6_t7ixt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_86t1j"]
+atlas = ExtResource("6_t7ixt")
+region = Rect2(500, 100, 250, 100)
+
+[resource]
+script = ExtResource("2_o53qf")
+name = "fried_fish"
+translated_name = SubResource("AtlasTexture_86t1j")
+type = 1
+ingredients = Array[ExtResource("1_hxbd0")]([ExtResource("3_bq6hh"), ExtResource("4_uprpq")])
+burger_image = ExtResource("1_qqouy")
+metadata/_custom_type_script = "uid://bcb10xydfb656"

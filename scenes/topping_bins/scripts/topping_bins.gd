@@ -17,7 +17,6 @@ func load_bins() -> void:
 	var bin_count : int = 0
 	for ingredient in pantry_component.master_recipe_book.recipes:
 		if (ingredient.type == Recipe.Type.TOPPINGS and ingredient.ingredients.size() == 1):
-			print("an ingredient was found!")
 			var new_topping_bin : ToppingBin = TOPPING_BIN.instantiate()
 			bin_grid.add_child(new_topping_bin)
 			new_topping_bin.image.texture = ingredient.pantry_image

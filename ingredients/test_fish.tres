@@ -14,6 +14,7 @@ region = Rect2(250, 100, 250, 100)
 
 [sub_resource type="Resource" id="Resource_0g6ys"]
 script = ExtResource("2_4rse3")
+alien_race = null
 alien_word = SubResource("AtlasTexture_lpu5u")
 metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
 
@@ -30,6 +31,8 @@ metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
 [resource]
 script = ExtResource("1_gvlgi")
 name = "blue_fish"
+cost = 5
+bonus_tip = 3
 type = 1
 translated_name = SubResource("AtlasTexture_5crpj")
 vocabulary = Array[ExtResource("2_4rse3")]([SubResource("Resource_0g6ys"), SubResource("Resource_gvlgi")])

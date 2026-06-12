@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cxm5onbpjf0mn" path="res://recipes/assets/grilled_cute_critter.png" id="1_r6qin"]
 [ext_resource type="Script" uid="uid://bcb10xydfb656" path="res://recipes/scripts/recipe.gd" id="2_mwfva"]
 [ext_resource type="Resource" uid="uid://dxgvr2uf4c6gk" path="res://ingredients/ingredient_cute_critter.tres" id="3_hayaa"]
-[ext_resource type="Resource" uid="uid://dcf1bph82pe07" path="res://ingredients/test_grill.tres" id="4_b2rj0"]
+[ext_resource type="Resource" uid="uid://d22uk88yp5a0w" path="res://ingredients/laser_grill.tres" id="4_r6qin"]
 [ext_resource type="Texture2D" uid="uid://djb2bf2pmlg7r" path="res://ingredients/assets/raw_cute_critter.png" id="6_g1uqw"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_q18rx"]
@@ -16,7 +16,7 @@ script = ExtResource("2_mwfva")
 name = "grilled_cute_critter"
 translated_name = SubResource("AtlasTexture_q18rx")
 type = 1
-ingredients = Array[ExtResource("1_ocv44")]([ExtResource("3_hayaa"), ExtResource("4_b2rj0")])
+ingredients = Array[ExtResource("1_ocv44")]([ExtResource("3_hayaa"), ExtResource("4_r6qin")])
 burger_image = ExtResource("1_r6qin")
 pantry_image = ExtResource("1_r6qin")
 metadata/_custom_type_script = "uid://bcb10xydfb656"

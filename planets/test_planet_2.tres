@@ -3,11 +3,13 @@
 [ext_resource type="Script" uid="uid://b3tp1iryspvs1" path="res://aliens/scripts/alien_resource.gd" id="1_3leep"]
 [ext_resource type="Script" uid="uid://bblqwyh8pgcb5" path="res://planets/scripts/planet.gd" id="1_s3vxo"]
 [ext_resource type="Resource" uid="uid://m2poeq831s65" path="res://aliens/test_alien_1.tres" id="2_nhngo"]
+[ext_resource type="Resource" uid="uid://b85q4rvil1xqf" path="res://aliens/alien_2.tres" id="3_nhngo"]
 
 [resource]
 script = ExtResource("1_s3vxo")
 name = "GRONK"
 alien_inhabitants = Dictionary[ExtResource("1_3leep"), int]({
-ExtResource("2_nhngo"): 1
+ExtResource("2_nhngo"): 1,
+ExtResource("3_nhngo"): 2
 })
 metadata/_custom_type_script = "uid://bblqwyh8pgcb5"

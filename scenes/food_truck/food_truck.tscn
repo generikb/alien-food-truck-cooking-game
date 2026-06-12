@@ -7,9 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://dj5uuhh6dcql" path="res://scenes/cooking_component/cooking_component.tscn" id="3_iket2"]
 [ext_resource type="Resource" uid="uid://cgfqgioqk7n7i" path="res://recipes/master_recipe_book.tres" id="3_muqak"]
 [ext_resource type="Resource" uid="uid://27ay08t8s7x4" path="res://ingredients/test_fish.tres" id="4_muqak"]
-[ext_resource type="Resource" uid="uid://dcf1bph82pe07" path="res://ingredients/test_grill.tres" id="5_dphbk"]
 [ext_resource type="Resource" uid="uid://bpwfqvrk2kqcl" path="res://ingredients/test_carrot.tres" id="9_dphbk"]
-[ext_resource type="PackedScene" uid="uid://boidmvf86dlrb" path="res://scenes/debug_food_maker/debug_food_maker.tscn" id="10_1v1of"]
 [ext_resource type="Resource" uid="uid://dyvy0xyhmcobd" path="res://ingredients/ingredient_lettuce.tres" id="10_bn5ox"]
 [ext_resource type="Resource" uid="uid://dxgvr2uf4c6gk" path="res://ingredients/ingredient_cute_critter.tres" id="11_bn5ox"]
 [ext_resource type="Resource" uid="uid://bous7nam0pfkr" path="res://ingredients/test_burger.tres" id="11_g5mrg"]
@@ -18,19 +16,24 @@
 [ext_resource type="Resource" uid="uid://dxnofgvp8fooi" path="res://recipes/raw_fish.tres" id="15_n40pv"]
 [ext_resource type="Texture2D" uid="uid://w8ti6mwsbs8b" path="res://scenes/food_truck/assets/truck_layout.png" id="17_lya7w"]
 [ext_resource type="PackedScene" uid="uid://v8yxgn2ovhxw" path="res://scenes/cooking_station/cooking_station.tscn" id="17_n1253"]
+[ext_resource type="Resource" uid="uid://d22uk88yp5a0w" path="res://ingredients/laser_grill.tres" id="18_2h58e"]
 [ext_resource type="Texture2D" uid="uid://djci427bvm3ak" path="res://scenes/food_truck/assets/new_burger.png" id="18_xifi5"]
+[ext_resource type="Resource" uid="uid://dc6pmt83e47la" path="res://ingredients/deep_fryer.tres" id="19_5cjm0"]
 [ext_resource type="Texture2D" uid="uid://oxlwg0xp5ql3" path="res://scenes/food_truck/assets/serve_burger.png" id="19_f4ebx"]
 [ext_resource type="Resource" uid="uid://vxa217wncg3x" path="res://recipes/raw_cute_critter.tres" id="19_mbrrc"]
 [ext_resource type="PackedScene" uid="uid://dyus85tnpllva" path="res://scenes/food_truck/trash_slot.tscn" id="20_f4ebx"]
 [ext_resource type="PackedScene" uid="uid://b7jbq3c8x8xo0" path="res://scenes/topping_bins/topping_bins.tscn" id="21_xfurn"]
 [ext_resource type="PackedScene" uid="uid://ckggpr0t1ik84" path="res://scenes/evaluation_screen/evaluation_screen.tscn" id="21_xojx6"]
 [ext_resource type="PackedScene" uid="uid://ce0kl87y01kln" path="res://scenes/meat_rack/meat_rack.tscn" id="24_ndeu4"]
+[ext_resource type="PackedScene" uid="uid://s3kyf01rg2hf" path="res://scenes/tip_jar/tip_jar.tscn" id="25_14o2h"]
+[ext_resource type="Texture2D" uid="uid://btehwi2u7r7ra" path="res://scenes/food_truck/assets/meal_prep_board.png" id="25_b653b"]
 
 [node name="FoodTruck" type="Node2D" unique_id=1812292303]
 script = ExtResource("1_byhn1")
 
 [node name="AlienHandler" type="CanvasLayer" parent="." unique_id=1755031515]
 unique_name_in_owner = true
+layer = -1
 
 [node name="Alien" parent="AlienHandler" unique_id=1529120254 node_paths=PackedStringArray("pantry_component") instance=ExtResource("2_muqak")]
 unique_name_in_owner = true
@@ -38,24 +41,25 @@ pantry_component = NodePath("../../PantryComponent")
 
 [node name="AlienStart" type="Marker2D" parent="AlienHandler" unique_id=1242972242]
 unique_name_in_owner = true
-position = Vector2(2503, 530)
+position = Vector2(1941, 46)
 
 [node name="AlienOrder" type="Marker2D" parent="AlienHandler" unique_id=570640485]
 unique_name_in_owner = true
-position = Vector2(1297, 530)
+position = Vector2(773, 47)
 
 [node name="AlienEnd" type="Marker2D" parent="AlienHandler" unique_id=118353681]
 unique_name_in_owner = true
-position = Vector2(-344, 527)
+position = Vector2(-720, 44)
 
 [node name="CookingComponent" parent="." unique_id=707008023 node_paths=PackedStringArray("pantry_component") instance=ExtResource("3_iket2")]
 pantry_component = NodePath("../PantryComponent")
 
 [node name="PantryComponent" parent="." unique_id=2011449451 instance=ExtResource("2_byhn1")]
-pantry = Array[ExtResource("3_blc6a")]([ExtResource("4_muqak"), ExtResource("9_dphbk"), ExtResource("11_g5mrg"), ExtResource("5_dphbk"), ExtResource("10_bn5ox"), ExtResource("11_bn5ox")])
+pantry = Array[ExtResource("3_blc6a")]([ExtResource("4_muqak"), ExtResource("9_dphbk"), ExtResource("11_g5mrg"), ExtResource("18_2h58e"), ExtResource("10_bn5ox"), ExtResource("11_bn5ox"), ExtResource("19_5cjm0")])
 master_recipe_book = ExtResource("3_muqak")
 
 [node name="TempBackgroundCanvas" type="CanvasLayer" parent="." unique_id=593195594]
+layer = -1
 
 [node name="TempBackground" type="TextureRect" parent="TempBackgroundCanvas" unique_id=980476254]
 offset_right = 1920.0
@@ -63,25 +67,40 @@ offset_bottom = 1080.0
 texture = ExtResource("17_lya7w")
 
 [node name="TrashSlot" parent="TempBackgroundCanvas" unique_id=1945748443 instance=ExtResource("20_f4ebx")]
-offset_left = 549.0
+offset_left = 579.0
 offset_top = 990.0
-offset_right = 774.0
+offset_right = 804.0
 offset_bottom = 1065.0
+
+[node name="MealPrepBoard" type="TextureRect" parent="TempBackgroundCanvas" unique_id=816386849]
+offset_left = 587.0
+offset_top = 721.0
+offset_right = 1162.0
+offset_bottom = 971.0
+texture = ExtResource("25_b653b")
 
 [node name="Burger" parent="TempBackgroundCanvas" unique_id=2145645586 instance=ExtResource("13_5o28k")]
 unique_name_in_owner = true
-offset_left = -287.0
+offset_left = -277.0
 offset_top = 77.0
-offset_right = 88.0
+offset_right = 98.0
 offset_bottom = 377.0
 
 [node name="CookingStation" parent="TempBackgroundCanvas" unique_id=1509647384 node_paths=PackedStringArray("cooking_component") instance=ExtResource("17_n1253")]
-offset_left = 1318.0
-offset_top = 826.0
-offset_right = -58.0
-offset_bottom = -43.0
+offset_left = 1240.0
+offset_top = 561.0
+offset_right = -30.0
+offset_bottom = -269.0
 cooking_component = NodePath("../../CookingComponent")
-cooking_method = ExtResource("5_dphbk")
+cooking_method = ExtResource("18_2h58e")
+
+[node name="CookingStation2" parent="TempBackgroundCanvas" unique_id=1032772467 node_paths=PackedStringArray("cooking_component") instance=ExtResource("17_n1253")]
+offset_left = 1240.0
+offset_top = 820.0
+offset_right = -30.0
+offset_bottom = -10.0
+cooking_component = NodePath("../../CookingComponent")
+cooking_method = ExtResource("19_5cjm0")
 
 [node name="RawFish" parent="TempBackgroundCanvas" unique_id=1481134545 instance=ExtResource("14_oln24")]
 visible = false
@@ -109,37 +128,36 @@ grow_horizontal = 1
 grow_vertical = 1
 recipe = ExtResource("19_mbrrc")
 
-[node name="DebugFoodMaker" parent="TempBackgroundCanvas" unique_id=1049929266 node_paths=PackedStringArray("pantry_component", "cooking_component", "burger", "alien") instance=ExtResource("10_1v1of")]
-unique_name_in_owner = true
-pantry_component = NodePath("../../PantryComponent")
-cooking_component = NodePath("../../CookingComponent")
-burger = NodePath("../Burger")
-alien = NodePath("../../AlienHandler/Alien")
-
 [node name="NewBurgerButton" type="Button" parent="TempBackgroundCanvas" unique_id=388793231]
 unique_name_in_owner = true
-offset_left = 799.0
+offset_left = 829.0
 offset_top = 985.0
-offset_right = 957.0
+offset_right = 987.0
 offset_bottom = 1068.0
 icon = ExtResource("18_xifi5")
 flat = true
 
 [node name="ServeBurgerButton" type="Button" parent="TempBackgroundCanvas" unique_id=909220138]
 unique_name_in_owner = true
-offset_left = 985.0
+offset_left = 1015.0
 offset_top = 985.0
-offset_right = 1143.0
+offset_right = 1173.0
 offset_bottom = 1068.0
 icon = ExtResource("19_f4ebx")
 flat = true
 
 [node name="ToppingBins" parent="TempBackgroundCanvas" unique_id=770368250 node_paths=PackedStringArray("pantry_component") instance=ExtResource("21_xfurn")]
-offset_left = 31.0
-offset_top = 574.0
-offset_right = 31.0
-offset_bottom = 574.0
+offset_left = 44.0
+offset_top = 579.0
+offset_right = 44.0
+offset_bottom = 579.0
 pantry_component = NodePath("../../PantryComponent")
+
+[node name="TipJar" parent="TempBackgroundCanvas" unique_id=1740409874 instance=ExtResource("25_14o2h")]
+offset_left = 103.0
+offset_top = 309.0
+offset_right = 103.0
+offset_bottom = 309.0
 
 [node name="MeatRack" parent="TempBackgroundCanvas" unique_id=1284006078 node_paths=PackedStringArray("pantry_component") instance=ExtResource("24_ndeu4")]
 offset_left = 1815.0
@@ -148,10 +166,32 @@ offset_right = 1815.0
 offset_bottom = 139.0
 pantry_component = NodePath("../../PantryComponent")
 
-[node name="EvaluationLayer" type="CanvasLayer" parent="." unique_id=1187024857]
+[node name="EvaluationLayer" type="Control" parent="." unique_id=511109536]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="EvaluationScreen" parent="EvaluationLayer" unique_id=1620834800 instance=ExtResource("21_xojx6")]
+[node name="EvaluationScreen" parent="EvaluationLayer" unique_id=1620834800 node_paths=PackedStringArray("alien", "alien_end", "prepared_burger", "tip_jar") instance=ExtResource("21_xojx6")]
 unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 955.0
+offset_top = 514.0
+offset_right = 955.0
+offset_bottom = 514.0
+grow_horizontal = 2
+grow_vertical = 2
+alien = NodePath("../../AlienHandler/Alien")
+alien_end = NodePath("../../AlienHandler/AlienEnd")
+prepared_burger = NodePath("../../TempBackgroundCanvas/Burger")
+tip_jar = NodePath("../../TempBackgroundCanvas/TipJar")
 
 [connection signal="pressed" from="TempBackgroundCanvas/NewBurgerButton" to="." method="_on_new_burger_button_pressed"]
 [connection signal="pressed" from="TempBackgroundCanvas/ServeBurgerButton" to="." method="_on_serve_burger_button_pressed"]

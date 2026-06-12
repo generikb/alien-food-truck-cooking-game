@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 Global="*uid://81rkqf1hufbq"
 Events="*uid://c3f81b7l2wyne"
 DayPlanner="*uid://byf3t8mgiuymf"
+Shop="*uid://ddeecr0cp8ov0"
 
 [display]
 

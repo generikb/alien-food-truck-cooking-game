@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://ddeecr0cp8ov0"]
+
+[ext_resource type="Script" uid="uid://bjw0wdlvrlmh" path="res://scenes/shop/scripts/shop.gd" id="1_100s2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_100s2"]
+bg_color = Color(0.34117648, 0.32941177, 0.43529412, 1)
+
+[node name="Shop" type="Control" unique_id=2080003368]
+z_index = 50
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_100s2")
+
+[node name="Panel" type="Panel" parent="." unique_id=1137292423]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_100s2")
+
+[node name="Button" type="Button" parent="." unique_id=1967057667]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -111.0
+offset_top = -65.0
+offset_right = -32.0
+offset_bottom = -34.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "Next Day"
+
+[node name="TempAddIngredient" type="Button" parent="." unique_id=2046909936]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 370.0
+offset_top = 483.0
+offset_right = 471.0
+offset_bottom = 514.0
+text = "Add Lettuce"
+
+[node name="TempAddCookingMethod" type="Button" parent="." unique_id=161816997]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 521.0
+offset_top = 483.0
+offset_right = 649.0
+offset_bottom = 514.0
+text = "Add Deep Fryer"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

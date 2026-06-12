@@ -5,7 +5,7 @@ extends Node
 
 @onready var alien_order: HFlowContainer = %AlienOrder
 @onready var alien_image: TextureRect = $AlienImage
-@onready var panel_container: PanelContainer = $AlienImage/PanelContainer
+@onready var speech_bubble: PanelContainer = %SpeechBubble
 
 
 var alien_menu : RecipeBook # a list of all recipes that can be made based on what ingredients are available
@@ -17,13 +17,13 @@ signal food_order_requested
 
 func setup_alien() -> void:
 	alien_image.texture = DayPlanner.current_alien.image
-	panel_container.hide()
+	speech_bubble.hide()
 	alien_menu = pantry_component.build_recipe_book()
 	print("alien race is: ", Global.ALIEN_RACE.find_key(DayPlanner.current_alien.alien_race))
 
 func move_alien(new_position: Vector2) -> void:
 	var tween = create_tween()
-	tween.tween_property(alien_image, "position", new_position, 2)
+	tween.tween_property(alien_image, "global_position", new_position, 2)
 	await tween.finished
 
 # this will eventually have to be more dynamic based on level/difficulty/etc
@@ -92,7 +92,7 @@ func add_item_to_order(selected_item : Recipe) -> void:
 
 # takes the current food order and returns the currently known translation for it
 func display_order(new_food_order : RecipeBook) -> void:
-	panel_container.show()
+	speech_bubble.show()
 	#do this cleaner later
 	for child in alien_order.get_children():
 		child.queue_free()

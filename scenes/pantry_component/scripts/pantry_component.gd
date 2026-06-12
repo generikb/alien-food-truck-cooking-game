@@ -14,3 +14,6 @@ func build_recipe_book() -> RecipeBook:
 		if item.ingredients.all(func(ingredient): return ingredient in pantry):
 			alien_menu.recipes.append(item)
 	return alien_menu
+
+func add_ingredient(ingredient : Ingredient) -> void:
+	pantry.append(ingredient)

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://s3kyf01rg2hf"]
+
+[ext_resource type="Texture2D" uid="uid://delt6muvx6eko" path="res://scenes/tip_jar/assets/tip_jar.png" id="1_4jmm4"]
+[ext_resource type="Script" uid="uid://s6fp4ex2hcuh" path="res://scenes/tip_jar/scripts/tip_jar.gd" id="1_ftm2u"]
+
+[node name="TipJar" type="Control" unique_id=1740409874]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_ftm2u")
+
+[node name="JarImage" type="TextureRect" parent="." unique_id=1692272104]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_4jmm4")
+
+[node name="JarMouth" type="Marker2D" parent="." unique_id=1349832885]
+position = Vector2(89, 9)

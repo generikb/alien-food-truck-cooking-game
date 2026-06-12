@@ -17,7 +17,6 @@ func create_new_meal() -> void:
 
 
 func add_to_meal(food : Recipe) -> void:
-	print("we're adding ",food.translated_name," to the meal")
 	meal.recipes.append(food)
 	meal_updated.emit(meal)
 
@@ -27,8 +26,8 @@ func remove_from_meal() -> void:
 	meal_updated.emit(meal)
 
 
-func cook_food(raw_food : Recipe, cooking_method : Ingredient) -> Recipe:
-	var required_ingredients : Array[Ingredient]= [cooking_method]
+func cook_food(raw_food : Recipe, cooking_method : CookingMethod) -> Recipe:
+	var required_ingredients : Array[Ingredient] = [cooking_method]
 	for ingredient in raw_food.ingredients:
 		required_ingredients.append(ingredient)
 	

@@ -41,7 +41,6 @@ func add_meat(meat : Recipe) -> void:
 
 func get_meat_rack_length() -> void:
 	var meat_count : int = meat_rack_h_box.get_child_count()
-	print("there are ", meat_count, " meats on the rack")
 	meat_rack_length = (meat_count * 100) + margin_container.get_theme_constant("margin_left") - 100
 
 
@@ -50,12 +49,14 @@ func open_meat_rack() -> void:
 	if not is_meat_rack_open:
 		var tween = create_tween()
 		tween.tween_property(self, "position:x", -meat_rack_length, 2.0).as_relative().set_trans(Tween.TRANS_ELASTIC).set_ease(Tween.EASE_OUT)
+		await tween.finished
 		is_meat_rack_open = true
 
 func close_meat_rack() -> void:
 	if is_meat_rack_open:
 		var tween = create_tween()
 		tween.tween_property(self, "position:x", meat_rack_length, 1.0).as_relative().set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_IN)
+		await tween.finished
 		is_meat_rack_open = false
 
 func _on_meat_button_pressed() -> void:

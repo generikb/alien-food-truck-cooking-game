@@ -17,7 +17,8 @@ offset_right = 900.0
 offset_bottom = 500.0
 texture = ExtResource("2_xit3u")
 
-[node name="PanelContainer" type="PanelContainer" parent="AlienImage" unique_id=513091387]
+[node name="SpeechBubble" type="PanelContainer" parent="AlienImage" unique_id=513091387]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = -474.0
 offset_top = 7.0
@@ -25,7 +26,7 @@ offset_right = -324.0
 offset_bottom = 157.0
 theme_override_styles/panel = SubResource("StyleBoxEmpty_y7hky")
 
-[node name="NinePatchRect" type="NinePatchRect" parent="AlienImage/PanelContainer" unique_id=981434640]
+[node name="NinePatchRect" type="NinePatchRect" parent="AlienImage/SpeechBubble" unique_id=981434640]
 layout_mode = 2
 texture = ExtResource("3_y7hky")
 patch_margin_left = 75
@@ -35,14 +36,14 @@ patch_margin_bottom = 75
 axis_stretch_horizontal = 2
 axis_stretch_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="AlienImage/PanelContainer" unique_id=544016444]
+[node name="MarginContainer" type="MarginContainer" parent="AlienImage/SpeechBubble" unique_id=544016444]
 layout_mode = 2
 theme_override_constants/margin_left = 50
 theme_override_constants/margin_top = 50
 theme_override_constants/margin_right = 50
 theme_override_constants/margin_bottom = 50
 
-[node name="AlienOrder" type="HFlowContainer" parent="AlienImage/PanelContainer/MarginContainer" unique_id=1268658666]
+[node name="AlienOrder" type="HFlowContainer" parent="AlienImage/SpeechBubble/MarginContainer" unique_id=1268658666]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(510, 0)
 layout_mode = 2

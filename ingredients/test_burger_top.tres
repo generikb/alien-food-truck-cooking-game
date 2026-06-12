@@ -5,6 +5,7 @@
 
 [sub_resource type="Resource" id="Resource_h20o8"]
 script = ExtResource("2_ffc4c")
+alien_race = null
 alien_word = "BOOGTOP"
 metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
 

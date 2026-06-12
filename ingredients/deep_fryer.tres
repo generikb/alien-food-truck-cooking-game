@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="CookingMethod" format=3 uid="uid://dc6pmt83e47la"]
+
+[ext_resource type="Script" uid="uid://bwwouod8xyth6" path="res://ingredients/scripts/cooking_method.gd" id="1_dm7im"]
+[ext_resource type="Texture2D" uid="uid://cg0ld1mylatrn" path="res://scenes/cooking_station/assets/deep_fryer.png" id="1_fnhwt"]
+[ext_resource type="Script" uid="uid://bj05b1vfbv3ij" path="res://ingredients/scripts/translation_info.gd" id="2_fnhwt"]
+[ext_resource type="Texture2D" uid="uid://dg0fldxe7ke0b" path="res://ingredients/assets/deep_fryer.png" id="3_b51jg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r38ag"]
+atlas = ExtResource("3_b51jg")
+region = Rect2(250, 0, 250, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w7wnc"]
+atlas = ExtResource("3_b51jg")
+region = Rect2(250, 100, 250, 100)
+
+[sub_resource type="Resource" id="Resource_eh4cn"]
+script = ExtResource("2_fnhwt")
+alien_word = SubResource("AtlasTexture_w7wnc")
+metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8cb1"]
+atlas = ExtResource("3_b51jg")
+region = Rect2(250, 200, 250, 100)
+
+[sub_resource type="Resource" id="Resource_4ehdi"]
+script = ExtResource("2_fnhwt")
+alien_race = 1
+alien_word = SubResource("AtlasTexture_u8cb1")
+metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
+
+[resource]
+script = ExtResource("1_dm7im")
+cooking_station_image = ExtResource("1_fnhwt")
+name = "deep_fryer"
+cost = 5
+bonus_tip = 1
+type = 5
+translated_name = SubResource("AtlasTexture_r38ag")
+vocabulary = Array[ExtResource("2_fnhwt")]([SubResource("Resource_eh4cn"), SubResource("Resource_4ehdi")])
+metadata/_custom_type_script = "uid://bwwouod8xyth6"

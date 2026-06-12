@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://nqgch6fydpbv" path="res://recipes/assets/test grilled veggie.png" id="1_n52mu"]
 [ext_resource type="Script" uid="uid://bcb10xydfb656" path="res://recipes/scripts/recipe.gd" id="2_i5e0t"]
 [ext_resource type="Resource" uid="uid://bpwfqvrk2kqcl" path="res://ingredients/test_carrot.tres" id="2_u2oiu"]
-[ext_resource type="Resource" uid="uid://dcf1bph82pe07" path="res://ingredients/test_grill.tres" id="3_n52mu"]
+[ext_resource type="Resource" uid="uid://d22uk88yp5a0w" path="res://ingredients/laser_grill.tres" id="4_qigct"]
 [ext_resource type="Texture2D" uid="uid://m5n8ovpa7mpl" path="res://ingredients/assets/raw_carrot.png" id="6_qigct"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ahsln"]
@@ -16,6 +16,6 @@ script = ExtResource("2_i5e0t")
 name = "grilled_carrot"
 translated_name = SubResource("AtlasTexture_ahsln")
 type = 3
-ingredients = Array[ExtResource("1_h2b5r")]([ExtResource("2_u2oiu"), ExtResource("3_n52mu")])
+ingredients = Array[ExtResource("1_h2b5r")]([ExtResource("2_u2oiu"), ExtResource("4_qigct")])
 burger_image = ExtResource("1_n52mu")
 metadata/_custom_type_script = "uid://bcb10xydfb656"

@@ -8,4 +8,4 @@
 [node name="DayPlanner" type="Node" unique_id=1215292247]
 script = ExtResource("1_exrfa")
 planets = Array[ExtResource("2_i6ag7")]([ExtResource("3_nm4tv"), ExtResource("4_fpwa3")])
-current_planet = ExtResource("3_nm4tv")
+current_planet = ExtResource("4_fpwa3")

@@ -4,6 +4,8 @@ extends Resource
 enum Type {MEAL_TYPE, MEATS, VEGGIES, TOPPINGS, SAUCES, COOKING_METHOD}
 
 @export var name : String
+@export var cost : int = 0
+@export var bonus_tip : int = 0
 @export var type : Type
 @export var translated_name : AtlasTexture
 

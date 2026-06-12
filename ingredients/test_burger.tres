@@ -14,6 +14,7 @@ region = Rect2(250, 100, 250, 100)
 
 [sub_resource type="Resource" id="Resource_xg33q"]
 script = ExtResource("2_hmy7w")
+alien_race = null
 alien_word = SubResource("AtlasTexture_ttvir")
 metadata/_custom_type_script = "uid://bj05b1vfbv3ij"
 

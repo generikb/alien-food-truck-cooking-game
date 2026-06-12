@@ -1,18 +1,35 @@
 [gd_scene format=3 uid="uid://v8yxgn2ovhxw"]
 
 [ext_resource type="Script" uid="uid://c70ycvdq277rb" path="res://scenes/cooking_station/scripts/cooking_station.gd" id="1_kpd3r"]
+[ext_resource type="Texture2D" uid="uid://dqfkyjd23qal0" path="res://scenes/cooking_station/assets/laser_grill.png" id="2_35ov8"]
+[ext_resource type="Texture2D" uid="uid://deoxi2pq8c31" path="res://recipes/assets/test fish.png" id="3_yxllw"]
+[ext_resource type="PackedScene" uid="uid://c0mc6qqtjmr8t" path="res://scenes/cooking_station/cooking_timer.tscn" id="4_sb3hb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yxllw"]
 
 [node name="CookingStation" type="PanelContainer" unique_id=1032772467]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = -920.0
-offset_bottom = -495.0
+offset_right = -1270.0
+offset_bottom = -830.0
 grow_horizontal = 2
 grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxEmpty_yxllw")
 script = ExtResource("1_kpd3r")
 
-[node name="Label" type="Label" parent="." unique_id=1102902925]
+[node name="StationImage" type="TextureRect" parent="." unique_id=901613243]
 layout_mode = 2
-text = "Test Grill"
-horizontal_alignment = 1
+texture = ExtResource("2_35ov8")
+
+[node name="testfood" type="TextureRect" parent="." unique_id=2047260988]
+visible = false
+layout_mode = 2
+texture = ExtResource("3_yxllw")
+stretch_mode = 3
+
+[node name="CookingTimer" parent="." unique_id=491890474 instance=ExtResource("4_sb3hb")]
+unique_name_in_owner = true
+layout_mode = 2
